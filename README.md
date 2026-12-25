@@ -1,6 +1,6 @@
 # Hi, I'm Bushra Zafar 👋
 
-### BS Computer Science Student | AI Automation | Web Development
+###  Computer Science Student | AI Automation | Web Development
 
 ## About Me
 
