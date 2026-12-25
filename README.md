@@ -48,50 +48,83 @@ I enjoy learning new technologies, building useful solutions, and exploring how 
 - MS Access
 - Matplotlib
 
-### 🛠️ Tools & Platforms
 
-<p>
-<img src="https://cdn.simpleicons.org/n8n/EA4B71" width="30"/> n8n
-</p>
-<p>
-<img src="https://cdn.simpleicons.org/zapier/FF4A00" width="30"/> Zapier
-</p>
-<p>
-<img src="https://cdn.simpleicons.org/make/6D00CC" width="30"/> Make
-</p>
-<p>
-<img src="https://skillicons.dev/icons?i=html" width="30"/> HTML
-</p>
-<p>
-<img src="https://skillicons.dev/icons?i=css" width="30"/> CSS
-</p>
-<p>
-<img src="https://skillicons.dev/icons?i=js" width="30"/> JavaScript
-</p>
-<p>
-<img src="https://skillicons.dev/icons?i=java" width="30"/> Java
-</p>
-<p>
-<img src="https://skillicons.dev/icons?i=react" width="30"/> React
-</p>
-<p>
-<img src="https://skillicons.dev/icons?i=vite" width="30"/> Vite
-</p>
-<p>
-<img src="https://skillicons.dev/icons?i=python" width="30"/> Python
-</p>
-<p>
-<img src="https://skillicons.dev/icons?i=github" width="30"/> GitHub
-</p>
-<p>
-<img src="https://skillicons.dev/icons?i=firebase" width="30"/> Firebase
-</p>
-<p>
-<img src="https://skillicons.dev/icons?i=netlify" width="30"/> Netlify
-</p>
-<p>
-<img src="https://skillicons.dev/icons?i=vercel" width="30"/> Vercel
-</p>
+
+<h2 align="center">🛠️ Tools & Platforms</h2>
+
+<table align="center">
+  <tr>
+    <td align="center" width="150">
+      <img src="https://cdn.simpleicons.org/n8n/EA4B71" width="40" height="40"/><br/>
+      <b>n8n</b>
+    </td>
+    <td align="center" width="150">
+      <img src="https://cdn.simpleicons.org/zapier/FF4A00" width="40" height="40"/><br/>
+      <b>Zapier</b>
+    </td>
+    <td align="center" width="150">
+      <img src="https://cdn.simpleicons.org/make/6D00CC" width="40" height="40"/><br/>
+      <b>Make</b>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=html" width="40"/><br/>
+      <b>HTML</b>
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=css" width="40"/><br/>
+      <b>CSS</b>
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=js" width="40"/><br/>
+      <b>JavaScript</b>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=java" width="40"/><br/>
+      <b>Java</b>
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=react" width="40"/><br/>
+      <b>React</b>
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=vite" width="40"/><br/>
+      <b>Vite</b>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=python" width="40"/><br/>
+      <b>Python</b>
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=github" width="40"/><br/>
+      <b>GitHub</b>
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=firebase" width="40"/><br/>
+      <b>Firebase</b>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=netlify" width="40"/><br/>
+      <b>Netlify</b>
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=vercel" width="40"/><br/>
+      <b>Vercel</b>
+    </td>
+    <td></td>
+  </tr>
+</table>
 
 
 ## AI Automation
