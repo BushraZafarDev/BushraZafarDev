@@ -1,16 +1,16 @@
 # Hi, I'm Bushra Zafar 👋
 
-###  Computer Science Student | AI Automation | Web Development
+### Computer Science Student | AI Automation | Web Development
 
 ## About Me
 
-I am a BS Computer Science student interested in AI Automation, Web Development, and practical software solutions.
+I am a Computer Science student passionate about AI Automation, Web Development, and building practical software solutions.
 
-Currently, I am working on-site at eFAIDA Technologies in AI Automation, where I am gaining practical experience with automation workflows and business processes.
+I previously worked on-site at **eFAIDA Technologies**, where I gained practical experience in AI automation workflows, project management, business processes, and technology-based solutions.
 
-I am also doing a remote Web Development internship at Hex Softwares Pvt. Ltd., where I am gaining hands-on experience in web development and practical projects.
+I also completed a remote **Web Development Internship at Hex Softwares Pvt. Ltd.**, where I gained hands-on experience in web development and practical projects.
 
-I enjoy learning new technologies, building useful solutions, and exploring how automation can make work faster and more efficient.
+I enjoy learning new technologies, building useful solutions, and exploring how automation can make work faster, smarter, and more efficient.
 
 ## What I Do
 
@@ -20,6 +20,7 @@ I enjoy learning new technologies, building useful solutions, and exploring how 
 - Workflow Automation
 - Database Management
 - Data Analysis
+- Business Process Automation
 - Continuous Learning
 
 ## Tech Stack
@@ -30,11 +31,11 @@ I enjoy learning new technologies, building useful solutions, and exploring how 
 - Java
 - Python
 - JavaScript
-- HTML
-- CSS
 
 ### Web Development
 
+- HTML
+- CSS
 - React
 - Vite
 - Bootstrap
@@ -47,47 +48,90 @@ I enjoy learning new technologies, building useful solutions, and exploring how 
 - MS Access
 - Matplotlib
 
-### Tools & Platforms
+### 🛠️ Tools & Platforms
 
-- GitHub
-- Firebase
-- Netlify
-- Canva
-- Make
-- Pipedream
+<p>
+<img src="https://cdn.simpleicons.org/n8n/EA4B71" width="30"/> n8n
+</p>
+<p>
+<img src="https://cdn.simpleicons.org/zapier/FF4A00" width="30"/> Zapier
+</p>
+<p>
+<img src="https://cdn.simpleicons.org/make/6D00CC" width="30"/> Make
+</p>
+<p>
+<img src="https://skillicons.dev/icons?i=html" width="30"/> HTML
+</p>
+<p>
+<img src="https://skillicons.dev/icons?i=css" width="30"/> CSS
+</p>
+<p>
+<img src="https://skillicons.dev/icons?i=js" width="30"/> JavaScript
+</p>
+<p>
+<img src="https://skillicons.dev/icons?i=java" width="30"/> Java
+</p>
+<p>
+<img src="https://skillicons.dev/icons?i=react" width="30"/> React
+</p>
+<p>
+<img src="https://skillicons.dev/icons?i=vite" width="30"/> Vite
+</p>
+<p>
+<img src="https://skillicons.dev/icons?i=python" width="30"/> Python
+</p>
+<p>
+<img src="https://skillicons.dev/icons?i=github" width="30"/> GitHub
+</p>
+<p>
+<img src="https://skillicons.dev/icons?i=firebase" width="30"/> Firebase
+</p>
+<p>
+<img src="https://skillicons.dev/icons?i=netlify" width="30"/> Netlify
+</p>
+<p>
+<img src="https://skillicons.dev/icons?i=vercel" width="30"/> Vercel
+</p>
+<p>
+<img src="https://cdn.simpleicons.org/canva/00C4CC" width="30"/> Canva
+</p>
+<p>
+<img src="https://img.shields.io/badge/Pipedream-30C2FF?logo=pipedream&logoColor=white" height="25"/> Pipedream
+</p>
 
 ## AI Automation
 
-I am currently exploring AI Automation and workflow automation to create practical solutions and improve business processes.
+I am exploring AI Automation and workflow automation to build practical solutions, streamline repetitive tasks, and improve business processes.
 
-My current focus includes:
+### My Focus Areas
 
 - AI Automation
 - Workflow Automation
 - Business Process Automation
 - Tool Integration
 - Automation Workflows
+- AI-powered Solutions
 - Problem Solving
 
 ## Experience
 
 ### AI Automation — eFAIDA Technologies
 
-**On-site**
+**On-site | Previous Experience**
 
-Currently working in AI Automation and gaining practical experience with automation workflows, business processes, integrations, and technology-based solutions.
+Previously worked in AI Automation at eFAIDA Technologies, gaining practical experience with automation workflows, business processes, integrations, project management, and technology-based solutions.
 
 ### Web Development Intern — Hex Softwares Pvt. Ltd.
 
 **Remote | August 2026 | 1 Month**
 
-Currently completing a Web Development internship and gaining hands-on experience through practical web development projects.
+Completed a remote Web Development internship, gaining hands-on experience through practical web development projects and learning web development concepts.
 
 ## Featured Projects
 
 ### Library Management System
 
-A C++ based project for managing library records and book-related operations.
+A C++ based project designed to manage library records and book-related operations.
 
 **Technology:** C++
 
@@ -99,7 +143,7 @@ A database project for managing recipes, ingredients, categories, recipe steps, 
 
 ### Cyber Attack Trend Analysis
 
-A data analysis project focused on analyzing cybersecurity threat trends.
+A data analysis project focused on exploring and analyzing cybersecurity threat trends.
 
 **Technology:** Python, NumPy, Pandas, Matplotlib
 
@@ -118,19 +162,20 @@ A C++ project designed to manage employee payroll-related information.
 ## Current Focus
 
 - Learning AI Automation
-- Learning Web Development
+- Improving Web Development Skills
 - Building Automation Workflows
-- Building Web Development Projects
-- Exploring AI-powered Automation
+- Exploring AI-powered Solutions
+- Learning New Technologies
 - Exploring Technology Integrations
-- Improving my software development skills
+- Developing Practical Software Projects
 
 ## Connect With Me
 
-LinkedIn: https://www.linkedin.com/in/bushra-zafar-6a82a3372
+📧 **Email:** bushraworks593@gmail.com
 
+💼 **LinkedIn:** https://www.linkedin.com/in/bushra-zafar-6a82a3372
 
-GitHub: https://github.com/BushraZafarDev
+💻 **GitHub:** https://github.com/BushraZafarDev
 
 ---
 
