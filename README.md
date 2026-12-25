@@ -1,10 +1,19 @@
-# Hi, I'm Bushra Zafar 👋
 
-### Computer Science Student | AI Automation | Web Development
+<div align="center">
 
-## About Me
+# 👋 Hi, I'm Bushra Zafar
 
-I am a Computer Science student passionate about AI Automation, Web Development, and building practical software solutions.
+### 💻 Computer Science Student | 🤖 AI Automation | 🌐 Web Development
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=8A5CF6&center=true&vCenter=true&width=600&lines=AI+Automation+Enthusiast;Web+Development+Learner;Building+Practical+Tech+Solutions;Always+Learning+and+Growing" />
+
+</div>
+
+---
+
+<h2 align="center">✨ About Me</h2>
+
+I am a Computer Science student passionate about **AI Automation, Web Development, and building practical software solutions.**
 
 I previously worked on-site at **eFAIDA Technologies**, where I gained practical experience in AI automation workflows, project management, business processes, and technology-based solutions.
 
@@ -12,43 +21,58 @@ I also completed a remote **Web Development Internship at Hex Softwares Pvt. Ltd
 
 I enjoy learning new technologies, building useful solutions, and exploring how automation can make work faster, smarter, and more efficient.
 
-## What I Do
+---
 
-- AI Automation
-- Web Development
-- Software Development
-- Workflow Automation
-- Database Management
-- Data Analysis
-- Business Process Automation
-- Continuous Learning
+<h2 align="center">🚀 What I Do</h2>
 
-## Tech Stack
+<div align="center">
 
-### Programming Languages
+| 💡 Area | 🎯 Focus |
+|:---:|:---|
+| 🤖 | AI Automation |
+| 🌐 | Web Development |
+| 💻 | Software Development |
+| ⚙️ | Workflow Automation |
+| 🗄️ | Database Management |
+| 📊 | Data Analysis |
+| 🔄 | Business Process Automation |
+| 📚 | Continuous Learning |
 
-- C++
-- Java
-- Python
-- JavaScript
+</div>
 
-### Web Development
+---
 
-- HTML
-- CSS
-- React
-- Vite
-- Bootstrap
+<h2 align="center">💻 Tech Stack</h2>
 
-### Data & Databases
+<h3 align="center">👩‍💻 Programming Languages</h3>
 
-- NumPy
-- Pandas
-- SQL
-- MS Access
-- Matplotlib
+<div align="center">
 
+<img src="https://skillicons.dev/icons?i=cpp,java,python,js" />
 
+</div>
+
+<h3 align="center">🌐 Web Development</h3>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,react,vite,bootstrap" />
+
+</div>
+
+<h3 align="center">📊 Data & Databases</h3>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/MS_Access-A4373A?style=for-the-badge&logo=microsoftaccess&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
+
+</div>
+
+---
 
 <h2 align="center">🛠️ Tools & Platforms</h2>
 
@@ -67,7 +91,6 @@ I enjoy learning new technologies, building useful solutions, and exploring how 
       <b>Make</b>
     </td>
   </tr>
-
   <tr>
     <td align="center">
       <img src="https://skillicons.dev/icons?i=html" width="40"/><br/>
@@ -82,7 +105,6 @@ I enjoy learning new technologies, building useful solutions, and exploring how 
       <b>JavaScript</b>
     </td>
   </tr>
-
   <tr>
     <td align="center">
       <img src="https://skillicons.dev/icons?i=java" width="40"/><br/>
@@ -97,7 +119,6 @@ I enjoy learning new technologies, building useful solutions, and exploring how 
       <b>Vite</b>
     </td>
   </tr>
-
   <tr>
     <td align="center">
       <img src="https://skillicons.dev/icons?i=python" width="40"/><br/>
@@ -112,7 +133,6 @@ I enjoy learning new technologies, building useful solutions, and exploring how 
       <b>Firebase</b>
     </td>
   </tr>
-
   <tr>
     <td align="center">
       <img src="https://skillicons.dev/icons?i=netlify" width="40"/><br/>
@@ -126,85 +146,117 @@ I enjoy learning new technologies, building useful solutions, and exploring how 
   </tr>
 </table>
 
+---
 
-## AI Automation
+<h2 align="center">🤖 AI Automation</h2>
 
 I am exploring AI Automation and workflow automation to build practical solutions, streamline repetitive tasks, and improve business processes.
 
-### My Focus Areas
+<h3 align="center">🎯 My Focus Areas</h3>
 
-- AI Automation
-- Workflow Automation
-- Business Process Automation
-- Tool Integration
-- Automation Workflows
-- AI-powered Solutions
-- Problem Solving
+<div align="center">
 
-## Experience
+<img src="https://img.shields.io/badge/AI_Automation-8A5CF6?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Workflow_Automation-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Business_Process_Automation-0D9488?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Tool_Integration-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AI_Powered_Solutions-DB2777?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Problem_Solving-0891B2?style=for-the-badge" />
 
-### AI Automation — eFAIDA Technologies
+</div>
+
+---
+
+<h2 align="center">💼 Experience</h2>
+
+### 🤖 AI Automation — eFAIDA Technologies
 
 **On-site | Previous Experience**
 
 Previously worked in AI Automation at eFAIDA Technologies, gaining practical experience with automation workflows, business processes, integrations, project management, and technology-based solutions.
 
-### Web Development Intern — Hex Softwares Pvt. Ltd.
+### 🌐 Web Development Intern — Hex Softwares Pvt. Ltd.
 
 **Remote | August 2026 | 1 Month**
 
 Completed a remote Web Development internship, gaining hands-on experience through practical web development projects and learning web development concepts.
 
-## Featured Projects
+---
 
-### Library Management System
+<h2 align="center">🌟 Featured Projects</h2>
+
+### 📚 Library Management System
 
 A C++ based project designed to manage library records and book-related operations.
 
-**Technology:** C++
+**Technology:** `C++`
 
-### Recipe Book Management System
+### 🍲 Recipe Book Management System
 
 A database project for managing recipes, ingredients, categories, recipe steps, favorites, ratings, and nutritional information.
 
-**Technology:** MS Access, SQL
+**Technology:** `MS Access` `SQL`
 
-### Cyber Attack Trend Analysis
+### 🔐 Cyber Attack Trend Analysis
 
 A data analysis project focused on exploring and analyzing cybersecurity threat trends.
 
-**Technology:** Python, NumPy, Pandas, Matplotlib
+**Technology:** `Python` `NumPy` `Pandas` `Matplotlib`
 
-### Snake Game
+### 🐍 Snake Game
 
 A Python-based game developed using Pygame.
 
-**Technology:** Python, Pygame
+**Technology:** `Python` `Pygame`
 
-### Payroll Management System
+### 💰 Payroll Management System
 
 A C++ project designed to manage employee payroll-related information.
 
-**Technology:** C++
-
-## Current Focus
-
-- Learning AI Automation
-- Improving Web Development Skills
-- Building Automation Workflows
-- Exploring AI-powered Solutions
-- Learning New Technologies
-- Exploring Technology Integrations
-- Developing Practical Software Projects
-
-## Connect With Me
-
-📧 **Email:** bushraworks593@gmail.com
-
-💼 **LinkedIn:** https://www.linkedin.com/in/bushra-zafar-6a82a3372
-
-💻 **GitHub:** https://github.com/BushraZafarDev
+**Technology:** `C++`
 
 ---
 
-### Build. Automate. Learn. Grow. 🚀
+<h2 align="center">🎯 Current Focus</h2>
+
+<div align="center">
+
+| 🚀 Learning & Building | 📌 Goals |
+|:---|:---|
+| AI Automation | Building automation workflows |
+| Web Development | Improving development skills |
+| AI-powered Solutions | Exploring new technologies |
+| Technology Integrations | Connecting different tools |
+| Software Projects | Developing practical solutions |
+
+</div>
+
+---
+
+<h2 align="center">📬 Connect With Me</h2>
+
+<div align="center">
+
+<a href="mailto:bushraworks593@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/bushra-zafar-6a82a3372">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/BushraZafarDev">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💜 Build. Automate. Learn. Grow. 🚀
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=8A5CF6&height=100&section=footer" />
+
+</div>
