@@ -92,12 +92,7 @@ I enjoy learning new technologies, building useful solutions, and exploring how 
 <p>
 <img src="https://skillicons.dev/icons?i=vercel" width="30"/> Vercel
 </p>
-<p>
-<img src="https://cdn.simpleicons.org/canva/00C4CC" width="30"/> Canva
-</p>
-<p>
-<img src="https://img.shields.io/badge/Pipedream-30C2FF?logo=pipedream&logoColor=white" height="25"/> Pipedream
-</p>
+
 
 ## AI Automation
 
